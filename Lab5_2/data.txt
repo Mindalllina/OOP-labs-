@@ -1,0 +1,6 @@
+5
+4 -2 7 -9 1
+Ivanenko 92
+Petrenko 74
+Shevchenko 88
+Bondarenko 65
