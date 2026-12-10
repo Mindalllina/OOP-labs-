@@ -1,6 +1,20 @@
 # ООП — лабораторні роботи
 Бублик Е.Ю., КН-1225а, варіант 1
 
-- Lab1 — класи (антилопи); Lab1A — Figure; Lab1B — Complex
-- Lab2 — перевантаження операторів; Lab2A — RealNumber; Lab2B — System; Lab2C — Date (ЛР2В)
-- Lab3 — наслідування, варіант 1; Lab3A — SOBAKA/SPANIEL/DOG
+Запуск будь-якої роботи: `./run.sh Lab2` (Linux/WSL) або `run Lab2` (Windows cmd).
+
+| Папка | Робота |
+|---|---|
+| Lab1 | ЛР1 — класи (антилопи) |
+| Lab1A, Lab1B | ЛР1А Figure, ЛР1Б Complex |
+| Lab2 | ЛР2 — перевантаження операторів |
+| Lab2A, Lab2B, Lab2C | ЛР2А RealNumber, ЛР2Б System, ЛР2В Date |
+| Lab3 | ЛР3 — наслідування, варіант 1 |
+| Lab3A | ЛР3А SOBAKA / SPANIEL / DOG |
+| Lab4 | ЛР4 — бінарний файл (антилопи) |
+| Lab4A, Lab4B | ЛР4А текстовий файл, ЛР4Б бінарний файл без масиву |
+| Lab4C | ЛР4В* — Student, бінарний файл STUDENTS.dat без масиву |
+| Lab5_1 | ЛР5.1 — шаблонний клас |
+| Lab5_2 | ЛР5.2 — контейнери STL, варіант 1 |
+| Lab5A | ЛР5А* — телефонна книжка map<Name, Number> |
+| Lab5B | ЛР5Б* — Person, Staff, два map (operator< і функтор) |
