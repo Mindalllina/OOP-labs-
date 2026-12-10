@@ -1,3 +1,7 @@
-lab1
 *.exe
 *.o
+*.dat
+*/app
+*/lab1
+*/lab2
+*/lab3
