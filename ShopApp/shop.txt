@@ -1,0 +1,17 @@
+# ShopApp – магазин електроніки
+# P|код|ОС|бренд|модель|ціна|діагональ|SIM|батарея мА·год|розмова год|очікування год
+# T|код|ОС|бренд|модель|ціна|пам'ять ГБ|карта пам'яті|матеріал|стілус
+# L|код|ОС|бренд|модель|ціна|клавіатура|динаміки|мікрофон|роз'єм|Wi-Fi|Bluetooth|NFC
+P|1|Android|Samsung|Galaxy A55|15999.00|6.6|дві SIM|5000|28|600
+P|2|iOS|Apple|iPhone 15|38999.00|6.1|nano SIM|3349|20|400
+P|3|Android|Sony|Xperia 10 V|17499.00|6.1|одна SIM|5000|30|650
+P|4|Android|Asus|Zenfone 10|27999.00|5.9|дві SIM|4300|25|500
+T|5|Android|Samsung|Galaxy Tab S9 FE|18999.00|128|1|метал|1
+T|6|iOS|Apple|iPad 10|19999.00|64|0|метал|1
+T|7|Android|Asus|ZenPad 10|7999.00|32|1|пластик|1
+T|8|Android|Sony|Xperia Tablet Z4|11999.00|32|1|скло|0
+L|9|Windows|Asus|VivoBook 15|24999.00|з цифровим блоком|1|1|1|1|1|0
+L|10|macOS|Apple|MacBook Air M3|54999.00|з підсвічуванням|1|1|1|1|1|0
+L|11|Windows|Samsung|Galaxy Book4|32999.00|з підсвічуванням|1|1|1|1|1|1
+L|12|Windows|Sony|VAIO E15|14999.00|стаціонарна|1|0|1|0|0|0
+P|13|Android|Samsung|Galaxy S24|35999.00|6.1|одна SIM|4000|20|400
